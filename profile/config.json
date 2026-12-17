@@ -1,0 +1,192 @@
+{
+  "username": "marwannofal",
+  "name": "MARWAN",
+  "role": "Full-stack software engineer building EdTech & web platforms",
+  "location": "Amman, Jordan",
+  "photo": "profile/avatar.jpg",
+  "faceCrop": {
+    "x": 0.14,
+    "y": 0,
+    "size": 0.68
+  },
+  "about": [
+    {
+      "message": "feat(classvera): build Moodle 5 reports with RabbitMQ",
+      "date": "today"
+    },
+    {
+      "message": "study(m.sc): explore system design in software engineering research",
+      "date": "this week"
+    },
+    {
+      "message": "feat(makken): launch Arabic-first Django 5 portal for training sponsors",
+      "date": "last month"
+    },
+    {
+      "message": "init(career): graduate in software engineering and start full-stack work",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    {
+      "name": "PHP",
+      "icon": "php"
+    },
+    {
+      "name": "Moodle",
+      "icon": "moodle"
+    },
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "Django",
+      "icon": "django"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "fastapi"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "React",
+      "icon": "react"
+    },
+    {
+      "name": "Node.js",
+      "icon": "nodedotjs"
+    },
+    {
+      "name": ".NET / C#",
+      "icon": "dotnet"
+    },
+    {
+      "name": "MySQL",
+      "icon": "mysql"
+    },
+    {
+      "name": "MariaDB",
+      "icon": "mariadb"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "Nginx",
+      "icon": "nginx"
+    },
+    {
+      "name": "RabbitMQ",
+      "icon": "rabbitmq"
+    },
+    {
+      "name": "Ubuntu",
+      "icon": "ubuntu"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    }
+  ],
+  "projects": [
+    {
+      "name": "coast-live",
+      "link": "https://github.com/marwannofal/coast-live",
+      "description": "Animated wallpapers track local daylight, weather and moon phases on GNOME and Android.",
+      "language": "JavaScript",
+      "tags": [
+        "GNOME",
+        "Android"
+      ]
+    },
+    {
+      "name": "workspace_motion",
+      "link": "https://github.com/marwannofal/workspace_motion",
+      "description": "Switch GNOME workspaces from the top bar with animated pixel trails, waves and sparks.",
+      "language": "JavaScript",
+      "tags": [
+        "GNOME",
+        "GJS"
+      ]
+    },
+    {
+      "name": "moodle_plugin_for_bulk_emails",
+      "link": "https://github.com/marwannofal/moodle_plugin_for_bulk_emails",
+      "description": "Send Moodle email campaigns through background tasks or parallel RabbitMQ workers.",
+      "language": "PHP",
+      "tags": [
+        "Moodle",
+        "RabbitMQ"
+      ]
+    },
+    {
+      "name": "Wikipedia_Knowledge_Graph",
+      "link": "https://github.com/marwannofal/Wikipedia_Knowledge_Graph",
+      "description": "Explore links between Wikipedia entries in an interactive graph built from infoboxes.",
+      "language": "Python",
+      "tags": [
+        "PyVis",
+        "JSONL"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "icon": "instagram",
+      "handle": "@marwannofal",
+      "url": "https://instagram.com/marwannofal"
+    },
+    {
+      "name": "GitHub",
+      "icon": "github",
+      "handle": "@marwannofal",
+      "url": "https://github.com/marwannofal"
+    },
+    {
+      "name": "LinkedIn",
+      "icon": "linkedin",
+      "handle": "in/marwannofal",
+      "url": "https://linkedin.com/in/marwannofal"
+    },
+    {
+      "name": "Email",
+      "icon": "mail",
+      "handle": "marwannofal64@gmail.com",
+      "url": "mailto:marwannofal64@gmail.com"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
+    }
+  }
+}
