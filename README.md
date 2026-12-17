@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img width="49%" alt="Sample data. 842 Commits, 64 PRs, 29 Issues, 118 Stars, 34 Repos, 48 followers" src="profile/cards/stats-light.svg"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img width="49%" alt="Sample data. Languages — PHP 37%, Python 28%, TypeScript 16%, JavaScript 10%, CSS 6%, Other 3%" src="profile/cards/languages-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img width="49%" alt="57 Commits, 0 PRs, 0 Issues, 1 Stars, 33 Repos, 6 followers" src="profile/cards/stats-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img width="49%" alt="Languages — C# 28%, TypeScript 19%, HTML 18%, SCSS 11%, Python 8%, Other 16%" src="profile/cards/languages-light.svg"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img width="100%" alt="Sample data. Contributions 1,219 Dec 18, 2025 – Dec 17, 2026. Current streak 9 days Dec 9, 2026 – Dec 17, 2026. Longest streak 25 days Sep 13, 2026 – Oct 7, 2026" src="profile/cards/streak-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img width="100%" alt="Contributions 505 Dec 14, 2025 – Dec 17, 2026. Current streak 2 days Dec 16, 2026 – Dec 17, 2026. Longest streak 13 days Nov 18, 2026 – Nov 30, 2026" src="profile/cards/streak-light.svg"></picture>
 </p>
 
 <p align="center">
