@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img width="49%" alt="443 Commits, 0 PRs, 0 Issues, 1 Stars, 34 Repos, 6 followers" src="profile/cards/stats-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img width="49%" alt="445 Commits, 0 PRs, 0 Issues, 1 Stars, 34 Repos, 6 followers" src="profile/cards/stats-light.svg"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img width="49%" alt="Languages — Python 37%, HTML 19%, C# 12%, CSS 9%, TypeScript 8%, Other 15%" src="profile/cards/languages-light.svg"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img width="100%" alt="Contributions 506 Dec 28, 2025 – Dec 28, 2026. Current streak 0 days No active days. Longest streak 13 days Nov 18, 2026 – Nov 30, 2026" src="profile/cards/streak-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img width="100%" alt="Contributions 508 Dec 28, 2025 – Dec 29, 2026. Current streak 1 day Dec 29, 2026. Longest streak 13 days Nov 18, 2026 – Nov 30, 2026" src="profile/cards/streak-light.svg"></picture>
 </p>
 
 <p align="center">
