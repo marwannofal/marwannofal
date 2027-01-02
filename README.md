@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img width="100%" alt="Contributions 508 Dec 28, 2025 – Jan 1, 2027. Current streak 0 days No active days. Longest streak 13 days Nov 18, 2026 – Nov 30, 2026" src="profile/cards/streak-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img width="100%" alt="Contributions 508 Dec 28, 2025 – Jan 2, 2027. Current streak 0 days No active days. Longest streak 13 days Nov 18, 2026 – Nov 30, 2026" src="profile/cards/streak-light.svg"></picture>
 </p>
 
 <p align="center">
